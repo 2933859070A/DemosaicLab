@@ -1,0 +1,7 @@
+# Development environment dependencies for Windows x64, Python 3.13.
+# Install the matching PyTorch/TorchVision CUDA wheels separately from pytorch.org.
+mmengine==0.10.7
+numpy==2.2.6
+onnxruntime==1.32.0
+setuptools==84.2.1
+wheel==0.48.0
